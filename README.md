@@ -13,6 +13,7 @@ New content is committed and pushed here as it is created.
 | `handouts/` | Client handouts, meal plans, grocery lists, lead magnets, e-books |
 | `research/` | Evidence summaries and source notes behind the claims we make |
 | `calendar/` | Content calendars and topic plans |
+| `nutrition-book/` | Step-by-step study notes from the nutritionist course, by module and chapter |
 
 ## Naming
 
