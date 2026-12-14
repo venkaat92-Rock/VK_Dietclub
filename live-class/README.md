@@ -1,0 +1,37 @@
+# 🎙️ Live Nutrition Class
+
+Study notes from the live nutrition class, rewritten **step by step in simple language** with everyday Indian food examples. Every topic ends with a short quiz, and the answers are at the bottom of each day's file.
+
+> These are **my own study notes** explaining what was taught in class, not a transcript.
+> General education only, not individual medical advice.
+
+## 📚 Classes
+
+| Day | Class date | Theme | Notes | Studied |
+|---|---|---|---|---|
+| Day 1 | — | Carbs, insulin, protein basics, fiber & GI, digestion | [Day 1 notes](2026-12-08-day01-carbs-insulin-digestion.md) | ✅ All 6 topics |
+| Day 2 | 2026-12-09 | Protein in depth | [Day 2 notes](2026-12-09-day02-protein.md) | 🟡 Topic 1 of 9 |
+| Day 3 | 2026-12-11 | Fats, keto, body fat %, trans fats | [Day 3 notes](2026-12-11-day03-fats.md) | 🟡 Topic 1 of 9 |
+
+Extra: [Quick reference cheat sheet](2026-12-14-cheat-sheet.md), with all the key numbers and memory tricks on one page.
+
+Each day's file holds the **full notes for every topic**. "Studied" shows how far we've gone through them together, step by step.
+
+## 📍 Progress log
+
+| Date | What was done |
+|---|---|
+| 2026-12-08 | Day 1: all 6 topics taught; low-GI food list and memory trick added |
+| 2026-12-09 | Day 2 (protein) class received; Topic 1 taught |
+| 2026-12-11 | Day 3 (fats) class received; Topic 1 taught |
+| 2026-12-14 | All notes uploaded to this repo |
+
+## 🏠 Pending homework from class
+- [ ] Read the full protein topic (Day 2)
+- [ ] Calculate your **BMR** (Basal Metabolic Rate) (Day 3)
+- [ ] Study fat sources, and vitamins and minerals: their functions and deficiency diseases (Day 3)
+
+## ℹ️ About these notes
+- The notes come from the class recordings and auto-generated meeting notes, so some words may have been transcribed wrongly.
+- Where a point said in class differs from standard nutrition science, there is a **✅ Fact check** box with the accurate version, and sources are listed at the bottom of each file.
+- See also the [Nutrition Book](../nutrition-book/README.md) for the course textbook notes.
