@@ -6,7 +6,7 @@
 
 | # | Topic | Studied in chat |
 |---|---|---|
-| 1 | Two ways to plan a diet | ⬜ |
+| 1 | Two ways to plan a diet | ✅ |
 | 2 | Ideal body weight (the quick formula) | ⬜ |
 | 3 | The 7 meal slots and the body clock | ⬜ |
 | 4 | Sleep, melatonin and blue light | ⬜ |
