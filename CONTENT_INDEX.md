@@ -4,6 +4,8 @@ A running log of every piece of content, newest first.
 
 | Date | Type | Title | File | Status |
 |---|---|---|---|---|
+| 2026-12-15 | Nutrition book | Reference: Nutritive Value of Indian Foods, diet-planning quick reference | [nutrition-book/reference-nvif/2026-12-15-nvif-diet-planning-reference.md](nutrition-book/reference-nvif/2026-12-15-nvif-diet-planning-reference.md) | Done |
+| 2026-12-15 | Nutrition book | Reference: Nutritive Value of Indian Foods, study notes (Ch 1–8) | [nutrition-book/reference-nvif/2026-12-15-nvif-study-notes.md](nutrition-book/reference-nvif/2026-12-15-nvif-study-notes.md) | Done |
 | 2026-12-14 | Live class | Quick reference cheat sheet (Days 1–3) | [live-class/2026-12-14-cheat-sheet.md](live-class/2026-12-14-cheat-sheet.md) | In progress |
 | 2026-12-11 | Live class | Day 3: Fats, keto, body fat %, trans fats | [live-class/2026-12-11-day03-fats.md](live-class/2026-12-11-day03-fats.md) | In progress (Topic 1 of 9 studied) |
 | 2026-12-09 | Live class | Day 2: Protein in depth | [live-class/2026-12-09-day02-protein.md](live-class/2026-12-09-day02-protein.md) | In progress (Topic 1 of 9 studied) |
