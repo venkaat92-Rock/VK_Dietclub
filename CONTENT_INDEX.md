@@ -4,6 +4,7 @@ A running log of every piece of content, newest first.
 
 | Date | Type | Title | File | Status |
 |---|---|---|---|---|
+| 2026-12-15 | Live class | Day 4: Diet planning basics: ideal weight, meal timing, sleep, counselling | [live-class/2026-12-15-day04-diet-planning-basics.md](live-class/2026-12-15-day04-diet-planning-basics.md) | In progress |
 | 2026-12-15 | Nutrition book | Reference: Nutritive Value of Indian Foods, diet-planning quick reference | [nutrition-book/reference-nvif/2026-12-15-nvif-diet-planning-reference.md](nutrition-book/reference-nvif/2026-12-15-nvif-diet-planning-reference.md) | Done |
 | 2026-12-15 | Nutrition book | Reference: Nutritive Value of Indian Foods, study notes (Ch 1–8) | [nutrition-book/reference-nvif/2026-12-15-nvif-study-notes.md](nutrition-book/reference-nvif/2026-12-15-nvif-study-notes.md) | Done |
 | 2026-12-14 | Live class | Quick reference cheat sheet (Days 1–3) | [live-class/2026-12-14-cheat-sheet.md](live-class/2026-12-14-cheat-sheet.md) | In progress |

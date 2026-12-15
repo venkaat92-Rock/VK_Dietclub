@@ -20,6 +20,11 @@
 | GI: low / medium / high | **≤55 / 56–69 / ≥70** |
 | Body fat, Indian men: normal / obese | **20–24% / above 25%** |
 | Essential body fat (men) | **2–5%** |
+| Ideal body weight (quick) | **Height (cm) − 100, ±2 kg** |
+| Healthy BMI for Indians | **18.5–22.9** |
+| Gap between tea/coffee and iron-rich food | **≥45 min (1 hr is safer)** |
+| Best time for a feast or dessert | **Lunch (~1 PM)** |
+| Dinner | **Light, low residue, ~7 PM** |
 
 ## 🧠 Memory tricks
 
@@ -43,3 +48,6 @@
 4. **Mix your dals** for complete protein.
 5. **Omega-3 for everyone**; avoid trans fat.
 6. **Light, early dinner** and good sleep.
+7. **7 meal slots:** early morning, breakfast, mid-morning, lunch, mid-evening, dinner, bedtime.
+8. **Dark room, no screens** before bed (melatonin needs darkness).
+9. Counselling: **customise, explain why, use simple words, always give an alternative.**
