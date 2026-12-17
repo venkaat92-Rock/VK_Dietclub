@@ -30,7 +30,7 @@ Each day's file holds the **full notes for every topic**. "Studied" shows how fa
 | 2026-12-15 | Day 4 (diet planning basics) class received; notes added; Day 4 Topic 1 taught |
 | 2026-12-15 | Day 1 confirmed complete. Started going through Day 2 in order: Topics 2–4 (amino acids; animal vs plant protein; mixing dals) taught |
 | 2026-12-17 | Day 5 (BMR, food safety, women's health) class received; notes added, including a BMR calculation helper |
-| 2026-12-17 | Day 2 Topics 5–7 (gut health; 3 jobs of protein; protein waste and kidneys; malnutrition; dinner, sleep and stress) taught. **Day 2 complete** 🎉 |
+| 2026-12-17 | Day 2 Topics 5–9 (gut health; 3 jobs of protein; protein waste and kidneys; malnutrition; dinner, sleep and stress) taught. **Day 2 complete** 🎉 |
 
 ## 🏠 Pending homework from class
 - [ ] Read the full protein topic (Day 2)
