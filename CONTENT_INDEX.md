@@ -10,7 +10,7 @@ A running log of every piece of content, newest first.
 | 2026-12-15 | Nutrition book | Reference: Nutritive Value of Indian Foods, study notes (Ch 1–8) | [nutrition-book/reference-nvif/2026-12-15-nvif-study-notes.md](nutrition-book/reference-nvif/2026-12-15-nvif-study-notes.md) | Done |
 | 2026-12-14 | Live class | Quick reference cheat sheet (Days 1–3) | [live-class/2026-12-14-cheat-sheet.md](live-class/2026-12-14-cheat-sheet.md) | In progress |
 | 2026-12-11 | Live class | Day 3: Fats, keto, body fat %, trans fats | [live-class/2026-12-11-day03-fats.md](live-class/2026-12-11-day03-fats.md) | In progress (Topic 1 of 9 studied) |
-| 2026-12-09 | Live class | Day 2: Protein in depth | [live-class/2026-12-09-day02-protein.md](live-class/2026-12-09-day02-protein.md) | In progress (Topic 1 of 9 studied) |
+| 2026-12-09 | Live class | Day 2: Protein in depth | [live-class/2026-12-09-day02-protein.md](live-class/2026-12-09-day02-protein.md) | Done |
 | 2026-12-08 | Live class | Day 1: Carbs, insulin, fiber & GI, digestion | [live-class/2026-12-08-day01-carbs-insulin-digestion.md](live-class/2026-12-08-day01-carbs-insulin-digestion.md) | Done |
 | 2026-12-14 | Nutrition book | Module 1, Ch 1: Food, Nutrition and Health (Steps 1–6) | [nutrition-book/module-1/2026-12-14-ch01-food-nutrition-health.md](nutrition-book/module-1/2026-12-14-ch01-food-nutrition-health.md) | In progress |
 | 2026-12-14 | Nutrition book | Module 1, Ch 2: Carbohydrates (overview) | [nutrition-book/module-1/2026-12-14-ch02-carbohydrates-overview.md](nutrition-book/module-1/2026-12-14-ch02-carbohydrates-overview.md) | In progress |
