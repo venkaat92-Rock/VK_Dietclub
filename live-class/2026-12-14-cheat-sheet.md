@@ -43,6 +43,7 @@
 - **Protein's 3 jobs:** Growth, Maintenance, Repair.
 - **Protein waste:** Urea, Uric acid, Ammonia (cleared by the kidneys).
 - **Grain + Gram = Complete Protein** (cereals lack lysine, pulses lack methionine)
+- **You are what you absorb:** probiotics = good bacteria (curd); prebiotics = their food (fiber)
 - **Kwashiorkor = swollen** (low protein); **Marasmus = skin and bones** (low everything).
 
 ## 📏 Golden rules
