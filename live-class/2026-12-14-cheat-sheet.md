@@ -25,6 +25,10 @@
 | Gap between tea/coffee and iron-rich food | **≥45 min (1 hr is safer)** |
 | Best time for a feast or dessert | **Lunch (~1 PM)** |
 | Dinner | **Light, low residue, ~7 PM** |
+| BMR quick rule | **Men 1 × kg × 24; women 0.9 × kg × 24 (kcal/day)** |
+| BMR Mifflin-St Jeor | **10W + 6.25H − 5A + 5 (men) / − 161 (women)** |
+| Activity factor | **Sedentary 1.2 · light 1.375 · moderate 1.55 · very active 1.725** |
+| Fever and BMR | **~10–13% higher per 1°C** |
 
 ## 🧠 Memory tricks
 
@@ -51,4 +55,6 @@
 6. **Light, early dinner** and good sleep.
 7. **7 meal slots:** early morning, breakfast, mid-morning, lunch, mid-evening, dinner, bedtime.
 8. **Dark room, no screens** before bed (melatonin needs darkness).
-9. Counselling: **customise, explain why, use simple words, always give an alternative.**
+9. **Lose fat, not muscle.** Avoid crash diets and fat-burner pills.
+10. **Read labels:** ingredients go from most to least; watch hidden sugar names.
+11. Counselling: **customise, explain why, use simple words, always give an alternative.**
