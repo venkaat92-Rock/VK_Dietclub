@@ -11,7 +11,7 @@
 | Energy: carbs / protein / fat | **4 / 4 / 9 kcal per gram** |
 | Protein (not exercising) | **0.8–1.0 g per kg body weight per day** |
 | Protein (regular gym) | **~1.2 g per kg per day** |
-| Visible fat (oil, ghee) | **10–15 g per day** (2–3 tsp) |
+| Visible fat (oil, ghee) | **10–15 g per day** (2–3 tsp; 1 tsp ≈ 5 g) |
 | Saliva made per day | **1–1.5 litres** |
 | Essential amino acids | **9** |
 | Red blood cell life | **120 days** |
@@ -52,6 +52,7 @@
 - **B vitamin names:** "Tea Reduces Naps; Please Pour Better Filter Coffee" = Thiamine, Riboflavin, Niacin, Pantothenic, Pyridoxine, Biotin, Folic acid, Cobalamin (B1, 2, 3, 5, 6, 7, 9, 12)
 - **B1 = Beri-Beri**, **B3 = 3 Ds** (dermatitis, diarrhoea, dementia), **B9 = folium (leaf)**, **C = anti-scurvy**
 - **Anaemia:** B6 → small cells (microcytic); B9 + B12 → big cells (megaloblastic)
+- **Fat:** "See it, measure it; can't see it, count it" (visible vs invisible fat)
 - **Kwashiorkor = swollen** (low protein); **Marasmus = skin and bones** (low everything).
 
 ## 📏 Golden rules
