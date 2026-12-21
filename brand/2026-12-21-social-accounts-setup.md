@@ -106,9 +106,11 @@ Posting through Claude only works with a **Professional** account (Creator or Bu
 
 ## Status checklist
 
-| Platform | Account created | Handle | Profile + banner | Linked | Connected to Claude |
-|---|---|---|---|---|---|
-| Brand Gmail | ☐ | — | — | — | — |
-| YouTube | ☐ | | ☐ | ☐ | ☐ |
-| Facebook Page | ☐ | | ☐ | ☐ (to IG) | ☐ |
-| Instagram (Creator) | ☐ | | ☐ | ☐ (to FB) | ☐ |
+| Platform | Account created | Handle | URL | Verified | Bio / description | Profile + banner | Linked | Connected to Claude |
+|---|---|---|---|---|---|---|---|---|
+| Brand Gmail | Skipped (existing Google account used; YouTube is a Brand Account) | — | — | — | — | — | — | — |
+| YouTube | ☑ 2026-12-21 | @vkdietclub | https://www.youtube.com/@vkdietclub | ☑ phone | ☑ description + keywords | ☑ logo / ☐ banner | ☑ links to IG + FB | ☐ |
+| Facebook Page (Creator) | ☑ 2026-12-21 | @vkdietclub | https://www.facebook.com/vkdietclub | — | ☑ bio; categories Nutritionist, Health/beauty, Education | ☑ logo / ☐ cover | ☐ (to IG) · ☑ YouTube + Instagram links | ☐ |
+| Instagram (Creator) | ☑ 2026-12-21 | @vkdietclub | https://www.instagram.com/vkdietclub | ☑ email | ☑ bio; category Nutritionist | ☑ logo | ☐ (to FB) · ☐ YouTube link in bio (mobile app only) | ☐ |
+
+Logo: [brand/logo/dietclub-logo-800.png](logo/dietclub-logo-800.png) (800×800).
