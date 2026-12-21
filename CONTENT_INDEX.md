@@ -4,6 +4,7 @@ A running log of every piece of content, newest first.
 
 | Date | Type | Title | File | Status |
 |---|---|---|---|---|
+| 2026-12-18 | Live class | Day 6: Micronutrients and fat-soluble vitamins A, D, E, K | [live-class/2026-12-18-day06-vitamins-fat-soluble.md](live-class/2026-12-18-day06-vitamins-fat-soluble.md) | In progress |
 | 2026-12-16 | Live class | Day 5: BMR, food safety & labels, weight loss, women's health | [live-class/2026-12-16-day05-bmr-food-safety-womens-health.md](live-class/2026-12-16-day05-bmr-food-safety-womens-health.md) | In progress |
 | 2026-12-15 | Live class | Day 4: Diet planning basics: ideal weight, meal timing, sleep, counselling | [live-class/2026-12-15-day04-diet-planning-basics.md](live-class/2026-12-15-day04-diet-planning-basics.md) | In progress |
 | 2026-12-15 | Nutrition book | Reference: Nutritive Value of Indian Foods, diet-planning quick reference | [nutrition-book/reference-nvif/2026-12-15-nvif-diet-planning-reference.md](nutrition-book/reference-nvif/2026-12-15-nvif-diet-planning-reference.md) | Done |

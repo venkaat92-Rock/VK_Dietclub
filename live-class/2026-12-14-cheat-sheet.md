@@ -29,6 +29,9 @@
 | BMR Mifflin-St Jeor | **10W + 6.25H − 5A + 5 (men) / − 161 (women)** |
 | Activity factor | **Sedentary 1.2 · light 1.375 · moderate 1.55 · very active 1.725** |
 | Fever and BMR | **~10–13% higher per 1°C** |
+| Fat-soluble vitamins | **A, D, E, K** (stored; overdose risk) |
+| Water-soluble vitamins | **B complex, C** (needed daily) |
+| Skin renewal with age | **~21–27 days young → ~31 at 30, ~41 at 40, ~51 at 50** |
 
 ## 🧠 Memory tricks
 
@@ -44,6 +47,7 @@
 - **Protein waste:** Urea, Uric acid, Ammonia (cleared by the kidneys).
 - **Grain + Gram = Complete Protein** (cereals lack lysine, pulses lack methionine)
 - **You are what you absorb:** probiotics = good bacteria (curd); prebiotics = their food (fiber)
+- **Vitamins:** A = Aankh (eyes) 👁️, D = Dhoop (sunlight, bones) ☀️, E = Ever young (antioxidant) ✨, K = Klotting 🩸
 - **Kwashiorkor = swollen** (low protein); **Marasmus = skin and bones** (low everything).
 
 ## 📏 Golden rules
