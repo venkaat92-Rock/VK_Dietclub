@@ -30,7 +30,8 @@
 | Activity factor | **Sedentary 1.2 · light 1.375 · moderate 1.55 · very active 1.725** |
 | Fever and BMR | **~10–13% higher per 1°C** |
 | Fat-soluble vitamins | **A, D, E, K** (stored; overdose risk) |
-| Water-soluble vitamins | **B complex, C** (needed daily) |
+| Water-soluble vitamins | **B complex, C** (needed daily; B12 is the only one stored) |
+| Folic acid in pregnancy | **~400 mcg/day from before conception** (as advised) |
 | Skin renewal with age | **~21–27 days young → ~31 at 30, ~41 at 40, ~51 at 50** |
 
 ## 🧠 Memory tricks
@@ -48,6 +49,9 @@
 - **Grain + Gram = Complete Protein** (cereals lack lysine, pulses lack methionine)
 - **You are what you absorb:** probiotics = good bacteria (curd); prebiotics = their food (fiber)
 - **Vitamins:** A = Aankh (eyes) 👁️, D = Dhoop (sunlight, bones) ☀️, E = Ever young (antioxidant) ✨, K = Klotting 🩸
+- **B vitamin names:** "Tea Reduces Naps; Please Pour Better Filter Coffee" = Thiamine, Riboflavin, Niacin, Pantothenic, Pyridoxine, Biotin, Folic acid, Cobalamin (B1, 2, 3, 5, 6, 7, 9, 12)
+- **B1 = Beri-Beri**, **B3 = 3 Ds** (dermatitis, diarrhoea, dementia), **B9 = folium (leaf)**, **C = anti-scurvy**
+- **Anaemia:** B6 → small cells (microcytic); B9 + B12 → big cells (megaloblastic)
 - **Kwashiorkor = swollen** (low protein); **Marasmus = skin and bones** (low everything).
 
 ## 📏 Golden rules

@@ -15,6 +15,7 @@ Study notes from the live nutrition class, rewritten **step by step in simple la
 | Day 4 | 2026-12-15 | Diet planning basics: ideal weight, meal timing, sleep, counselling | [Day 4 notes](2026-12-15-day04-diet-planning-basics.md) | 🟡 Topic 1 of 8 |
 | Day 5 | 2026-12-16 | BMR, food safety & labels, weight loss, women's health | [Day 5 notes](2026-12-16-day05-bmr-food-safety-womens-health.md) | ⬜ Not started |
 | Day 6 | 2026-12-18 | Micronutrients and fat-soluble vitamins A, D, E, K | [Day 6 notes](2026-12-18-day06-vitamins-fat-soluble.md) | ⬜ Not started |
+| Day 7 | 2026-12-21 | Water-soluble vitamins: B complex and C | [Day 7 notes](2026-12-21-day07-vitamins-water-soluble.md) | ⬜ Not started |
 
 Extra: [Quick reference cheat sheet](2026-12-14-cheat-sheet.md), with all the key numbers and memory tricks on one page.
 
@@ -33,16 +34,18 @@ Each day's file holds the **full notes for every topic**. "Studied" shows how fa
 | 2026-12-17 | Day 5 (BMR, food safety, women's health) class received; notes added, including a BMR calculation helper |
 | 2026-12-17 | Day 2 Topics 5–9 (gut health; 3 jobs of protein; protein waste and kidneys; malnutrition; dinner, sleep and stress) taught. **Day 2 complete** 🎉 |
 | 2026-12-21 | Day 6 (vitamins A, D, E, K) class received; notes added with a vitamin memory map |
+| 2026-12-21 | Day 7 (B complex and vitamin C) class received; notes added with a B-vitamin memory map |
 
 ## 🏠 Pending homework from class
 - [x] Read the full protein topic (Day 2)
 - [ ] Calculate your **BMR** (Basal Metabolic Rate) (Day 3). See the [BMR helper in Day 5](2026-12-16-day05-bmr-food-safety-womens-health.md#topic-5-how-to-calculate-bmr-homework-helper-)
-- [ ] Study fat sources, and vitamins and minerals: their functions and deficiency diseases (Day 3). Vitamins A, D, E and K are covered in [Day 6](2026-12-18-day06-vitamins-fat-soluble.md); B, C and minerals still to come
+- [ ] Study fat sources, and vitamins and minerals: their functions and deficiency diseases (Day 3). Vitamins covered in [Day 6](2026-12-18-day06-vitamins-fat-soluble.md) (A, D, E, K) and [Day 7](2026-12-21-day07-vitamins-water-soluble.md) (B, C); minerals still to come
 - [ ] Keep a calculator handy for the next class: diet-plan calculations (Day 4)
 
 ## 📅 Coming up
-- Class schedule may change (Tue/Thu/Sat or Mon/Wed/Fri), to be confirmed.
-- Vitamins A, D, E, K were covered on Day 6. **Water-soluble vitamins (B complex, C) and minerals** are still to come.
+- Module 2 classes may move to **Mon/Wed/Fri**, to be confirmed.
+- Next class: leftover Module 1 topics plus the **diet-plan calculations** (keep a calculator ready).
+- All vitamins are now covered (Days 6–7). **Minerals** are still to come.
 
 ## ℹ️ About these notes
 - The notes come from the class recordings and auto-generated meeting notes, so some words may have been transcribed wrongly.
