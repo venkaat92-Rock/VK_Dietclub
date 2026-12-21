@@ -43,7 +43,7 @@
 - **Carbs = electricity, protein = bricks.**
 - **Fiber = speed-breaker** for blood sugar.
 - **Saturated = Solid, Unsaturated = Unfrozen (liquid).**
-- **Fat's 5 jobs:** Heat, Vitamins (A, D, E, K), Brain, Joints, Taste.
+- **Fat's 5 jobs:** Warm, Vitamins (A, D, E, K), Brain, Joints, Taste (🧣 blanket · 💊 carrier · 🔌 wire coating · ⚙️ machine oil · 😋 flavour).
 - **Protein's 3 jobs:** Growth, Maintenance, Repair.
 - **Protein waste:** Urea, Uric acid, Ammonia (cleared by the kidneys).
 - **Grain + Gram = Complete Protein** (cereals lack lysine, pulses lack methionine)
