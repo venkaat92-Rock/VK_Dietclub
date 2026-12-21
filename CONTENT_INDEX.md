@@ -4,6 +4,7 @@ A running log of every piece of content, newest first.
 
 | Date | Type | Title | File | Status |
 |---|---|---|---|---|
+| 2026-12-21 | Brand | DietClub social accounts setup kit (YouTube, Facebook, Instagram) | [brand/2026-12-21-social-accounts-setup.md](brand/2026-12-21-social-accounts-setup.md) | Done |
 | 2026-12-21 | Live class | Day 7: Water-soluble vitamins: B complex and C | [live-class/2026-12-21-day07-vitamins-water-soluble.md](live-class/2026-12-21-day07-vitamins-water-soluble.md) | In progress |
 | 2026-12-18 | Live class | Day 6: Micronutrients and fat-soluble vitamins A, D, E, K | [live-class/2026-12-18-day06-vitamins-fat-soluble.md](live-class/2026-12-18-day06-vitamins-fat-soluble.md) | In progress |
 | 2026-12-16 | Live class | Day 5: BMR, food safety & labels, weight loss, women's health | [live-class/2026-12-16-day05-bmr-food-safety-womens-health.md](live-class/2026-12-16-day05-bmr-food-safety-womens-health.md) | In progress |

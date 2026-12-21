@@ -26,6 +26,7 @@ The repo has **three separate areas**. Keep each piece in its own area.
 | `handouts/` | Client handouts, meal plans, grocery lists, lead magnets, e-books |
 | `research/` | Evidence summaries and source notes behind the claims we make |
 | `calendar/` | Content calendars and topic plans |
+| `brand/` | Brand kit, social account setup, bios, logos and banners |
 
 ## Naming
 
