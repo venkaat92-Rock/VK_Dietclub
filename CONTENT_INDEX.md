@@ -4,6 +4,7 @@ A running log of every piece of content, newest first.
 
 | Date | Type | Title | File | Status |
 |---|---|---|---|---|
+| 2026-12-21 | Social | Reel/Short: 5 Indian breakfasts with 11–18 g protein (video + captions) | [social/2026-12-21-reel-protein-breakfasts.md](social/2026-12-21-reel-protein-breakfasts.md) | Ready to post |
 | 2026-12-21 | Brand | DietClub social accounts setup kit (YouTube, Facebook, Instagram) | [brand/2026-12-21-social-accounts-setup.md](brand/2026-12-21-social-accounts-setup.md) | Done |
 | 2026-12-21 | Live class | Day 7: Water-soluble vitamins: B complex and C | [live-class/2026-12-21-day07-vitamins-water-soluble.md](live-class/2026-12-21-day07-vitamins-water-soluble.md) | In progress |
 | 2026-12-18 | Live class | Day 6: Micronutrients and fat-soluble vitamins A, D, E, K | [live-class/2026-12-18-day06-vitamins-fat-soluble.md](live-class/2026-12-18-day06-vitamins-fat-soluble.md) | In progress |
