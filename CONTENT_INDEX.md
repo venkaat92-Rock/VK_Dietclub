@@ -4,6 +4,7 @@ A running log of every piece of content, newest first.
 
 | Date | Type | Title | File | Status |
 |---|---|---|---|---|
+| 2026-12-22 | Social | AI talking video (test): Why a protein-rich breakfast matters (Higgsfield) | [social/2026-12-22-ai-avatar-breakfast-benefits.md](social/2026-12-22-ai-avatar-breakfast-benefits.md) | Test, needs review |
 | 2026-12-21 | Brand | DietClub social accounts created as @vkdietclub (YouTube, Facebook Page, Instagram); status checklist updated | [brand/2026-12-21-social-accounts-setup.md](brand/2026-12-21-social-accounts-setup.md) | In progress |
 | 2026-12-21 | Social | Reel/Short: 5 Indian breakfasts with 11–18 g protein (video + captions) | [social/2026-12-21-reel-protein-breakfasts.md](social/2026-12-21-reel-protein-breakfasts.md) | Ready to post |
 | 2026-12-21 | Brand | DietClub social accounts setup kit (YouTube, Facebook, Instagram) | [brand/2026-12-21-social-accounts-setup.md](brand/2026-12-21-social-accounts-setup.md) | Done |
