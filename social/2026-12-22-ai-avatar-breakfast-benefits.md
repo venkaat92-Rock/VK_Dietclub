@@ -4,10 +4,10 @@
 |---|---|
 | **Type** | AI-generated talking video (test) for Reels, Shorts and Facebook Reels |
 | **Made with** | Higgsfield, model Seedance 2.6 (text to video with native speech) |
-| **Specs** | 15 s, 9:16, 720p, with generated voice and room sound |
+| **Specs** | 15 s, 9:16, 720×1280, H.264 + AAC, with generated voice and room sound |
 | **Cost** | 105 credits (720p). 1080p would be 240 credits |
 | **Higgsfield job** | `1ec87826-553f-4714-afc7-3ceafa0436bc` (in your Higgsfield library, generated 2026-12-22) |
-| **Video file** | `2026-12-22-ai-avatar-breakfast-benefits.mp4` (to be added once the download host is allowed) |
+| **Video file** | [2026-12-22-ai-avatar-breakfast-benefits.mp4](2026-12-22-ai-avatar-breakfast-benefits.mp4): 15 s, 720×1280, 3.5 MB |
 | **Status** | Test, review before posting |
 
 ## Script (spoken, about 15 s)
