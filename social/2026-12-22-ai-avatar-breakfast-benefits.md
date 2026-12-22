@@ -42,7 +42,7 @@ Easy options:
 🥚 Boiled eggs
 🧀 Paneer bhurji
 
-📌 Save this and follow DietClub for simple, science-backed Indian nutrition.
+📌 Save this and follow @vkdietclub for simple, science-backed Indian nutrition.
 
 Education only, not medical advice. This video features an AI-generated presenter.
 
@@ -58,7 +58,7 @@ Education only, not medical advice. This video features an AI-generated presente
 ```
 A protein-rich Indian breakfast like moong dal chilla, eggs or paneer keeps you full longer, steadies your energy and cuts mid-morning cravings.
 
-Subscribe to DietClub for simple, science-backed Indian nutrition 🥗
+Subscribe to DietClub (@vkdietclub) for simple, science-backed Indian nutrition 🥗
 
 This video features an AI-generated presenter. Education only, not medical advice.
 #shorts #nutrition #proteinbreakfast

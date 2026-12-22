@@ -30,7 +30,7 @@ Low on protein at breakfast? These 5 Indian options give you 11–18 g each 💪
 Most adults need about 0.8 g protein per kg body weight a day (ICMR-NIN). For a 60 kg adult that's about 50 g, so one of these covers roughly a quarter of it 🙌
 
 📌 Save this for tomorrow morning
-👉 Follow @DietClub for simple, science-backed Indian nutrition
+👉 Follow @vkdietclub for simple, science-backed Indian nutrition
 
 Values are approximate and vary by recipe. Education only, not medical advice.
 
@@ -58,7 +58,7 @@ Struggling to hit your protein goal? Start with breakfast. These 5 everyday Indi
 
 How much do you need? About 0.8 g per kg body weight per day for most adults (ICMR-NIN RDA 2020). A 60 kg adult needs about 50 g a day.
 
-Subscribe to DietClub for simple, science-backed Indian nutrition 🥗
+Subscribe to DietClub (@vkdietclub) for simple, science-backed Indian nutrition 🥗
 
 Values are approximate and vary by recipe and brand. This video is for education only and is not medical advice.
 
@@ -74,7 +74,7 @@ Low on protein at breakfast? 🍳 Try these 5 Indian options with 11–18 g prot
 
 Which one is your go-to? Tell us in the comments 👇
 
-Follow DietClub for simple, science-backed Indian nutrition.
+Follow @vkdietclub for simple, science-backed Indian nutrition.
 (Values approximate. Education only, not medical advice.)
 ```
 
