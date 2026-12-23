@@ -43,7 +43,7 @@
 - **Insulin = key**, cell = lock.
 - **Carbs = electricity, protein = bricks.**
 - **Fiber = speed-breaker** for blood sugar.
-- **Saturated = Solid, Unsaturated = Unfrozen (liquid).**
+- **Saturated = Solid, Unsaturated = Unfrozen (liquid).** "Solid in small, liquid by rotation, omega-3 for all."
 - **Fat's 5 jobs:** Warm, Vitamins (A, D, E, K), Brain, Joints, Taste (🧣 blanket · 💊 carrier · 🔌 wire coating · ⚙️ machine oil · 😋 flavour).
 - **Protein's 3 jobs:** Growth, Maintenance, Repair.
 - **Protein waste:** Urea, Uric acid, Ammonia (cleared by the kidneys).
