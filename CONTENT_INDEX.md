@@ -4,6 +4,7 @@ A running log of every piece of content, newest first.
 
 | Date | Type | Title | File | Status |
 |---|---|---|---|---|
+| 2026-12-23 | Social | Instagram Reel: Don't skip breakfast (AI avatar, Instagram-safe edit with hook, benefit ticks, food cards, cover, caption) | [social/2026-12-23-reel-ai-avatar-breakfast-instagram.md](social/2026-12-23-reel-ai-avatar-breakfast-instagram.md) | Ready for review |
 | 2026-12-23 | Social | Test videos (15 s): real video with cleaned voice + new backgrounds, and AI avatar on breakfast benefits | [social/2026-12-23-test-videos-real-and-avatar.md](social/2026-12-23-test-videos-real-and-avatar.md) | Test, needs review |
 | 2026-12-22 | Brand | DietClub account reference: YouTube, Facebook, Instagram (@vkdietclub) | [brand/accounts.md](brand/accounts.md) | Done |
 | 2026-12-22 | Calendar | 80 content topic ideas from live classes (Days 1–7) and the book, with one-liner hooks | [calendar/2026-12-22-content-topic-ideas.md](calendar/2026-12-22-content-topic-ideas.md) | Done |
