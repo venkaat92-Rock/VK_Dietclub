@@ -55,6 +55,7 @@
 - **Anaemia:** B6 → small cells (microcytic); B9 + B12 → big cells (megaloblastic)
 - **Fat:** "See it, measure it; can't see it, count it" (visible vs invisible fat)
 - **Body fat:** "Weight lies, fat % tells, the waist warns"
+- **Trans fat:** "Crispy for months = trouble for years". Avoid partially hydrogenated oil, vanaspati, shortening, reused frying oil.
 - **Kwashiorkor = swollen** (low protein); **Marasmus = skin and bones** (low everything).
 
 ## 📏 Golden rules
