@@ -19,7 +19,8 @@
 | Normal blood pH | **~7.4 (slightly alkaline)** |
 | GI: low / medium / high | **≤55 / 56–69 / ≥70** |
 | Body fat, Indian men: normal / obese | **20–24% / above 25%** |
-| Essential body fat (men) | **2–5%** |
+| Essential body fat | **Men 2–5%, women 10–13%** |
+| Healthy waist (Indians) | **Men below 90 cm, women below 80 cm** |
 | Ideal body weight (quick) | **Height (cm) − 100, ±2 kg** |
 | Healthy BMI for Indians | **18.5–22.9** |
 | Gap between tea/coffee and iron-rich food | **≥45 min (1 hr is safer)** |
@@ -53,6 +54,7 @@
 - **B1 = Beri-Beri**, **B3 = 3 Ds** (dermatitis, diarrhoea, dementia), **B9 = folium (leaf)**, **C = anti-scurvy**
 - **Anaemia:** B6 → small cells (microcytic); B9 + B12 → big cells (megaloblastic)
 - **Fat:** "See it, measure it; can't see it, count it" (visible vs invisible fat)
+- **Body fat:** "Weight lies, fat % tells, the waist warns"
 - **Kwashiorkor = swollen** (low protein); **Marasmus = skin and bones** (low everything).
 
 ## 📏 Golden rules

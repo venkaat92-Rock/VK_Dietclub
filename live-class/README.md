@@ -11,7 +11,7 @@ Study notes from the live nutrition class, rewritten **step by step in simple la
 |---|---|---|---|---|
 | Day 1 | — | Carbs, insulin, protein basics, fiber & GI, digestion | [Day 1 notes](2026-12-08-day01-carbs-insulin-digestion.md) | ✅ All 6 topics |
 | Day 2 | 2026-12-09 | Protein in depth | [Day 2 notes](2026-12-09-day02-protein.md) | ✅ All 9 topics |
-| Day 3 | 2026-12-11 | Fats, keto, body fat %, trans fats | [Day 3 notes](2026-12-11-day03-fats.md) | 🟡 Topics 1–5 of 9 |
+| Day 3 | 2026-12-11 | Fats, keto, body fat %, trans fats | [Day 3 notes](2026-12-11-day03-fats.md) | 🟡 Topics 1–6 of 9 |
 | Day 4 | 2026-12-15 | Diet planning basics: ideal weight, meal timing, sleep, counselling | [Day 4 notes](2026-12-15-day04-diet-planning-basics.md) | 🟡 Topic 1 of 8 |
 | Day 5 | 2026-12-16 | BMR, food safety & labels, weight loss, women's health | [Day 5 notes](2026-12-16-day05-bmr-food-safety-womens-health.md) | ⬜ Not started |
 | Day 6 | 2026-12-18 | Micronutrients and fat-soluble vitamins A, D, E, K | [Day 6 notes](2026-12-18-day06-vitamins-fat-soluble.md) | ⬜ Not started |
@@ -37,6 +37,7 @@ Each day's file holds the **full notes for every topic**. "Studied" shows how fa
 | 2026-12-21 | Day 7 (B complex and vitamin C) class received; notes added with a B-vitamin memory map |
 | 2026-12-21 | Continued in order with Day 3: Topics 2–4 (choosing rice; why the body needs fat; visible vs invisible fat) taught |
 | 2026-12-22 | Day 3 Topic 5 (keto and bulletproof coffee) taught |
+| 2026-12-23 | Day 3 Topic 6 (body fat %) taught |
 
 ## 🏠 Pending homework from class
 - [x] Read the full protein topic (Day 2)
