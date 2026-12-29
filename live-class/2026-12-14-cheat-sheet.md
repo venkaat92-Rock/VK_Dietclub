@@ -32,6 +32,10 @@
 | Fever and BMR | **~10–13% higher per 1°C** |
 | Fat-soluble vitamins | **A, D, E, K** (stored; overdose risk) |
 | Water-soluble vitamins | **B complex, C** (needed daily; B12 is the only one stored) |
+| Macro vs trace minerals | **More than vs less than 100 mg/day** |
+| Salt | **Less than 5 g/day** (~1 tsp) |
+| Home ORS | **1 L water + 6 level tsp sugar + ½ level tsp salt** |
+| Brazil nuts | **Max 1–2 a day** (selenium) |
 | Folic acid in pregnancy | **~400 mcg/day from before conception** (as advised) |
 | Skin renewal with age | **~21–27 days young → ~31 at 30, ~41 at 40, ~51 at 50** |
 
@@ -56,6 +60,11 @@
 - **Fat:** "See it, measure it; can't see it, count it" (visible vs invisible fat)
 - **Body fat:** "Weight lies, fat % tells, the waist warns"
 - **Trans fat:** "Crispy for months = trouble for years". Avoid partially hydrogenated oil, vanaspati, shortening, reused frying oil.
+- **Macro minerals:** "Can People Make Salty Potato Chips?" = Calcium, Phosphorus, Magnesium, Sodium, Potassium, Chloride
+- **Trace minerals:** "I I Zip Cool Shoes, Cool Feet" = Iron, Iodine, Zinc, Copper, Selenium, Chromium, Fluoride
+- **Electrolytes:** "Sodium holds water, potassium powers muscles, chloride makes acid"
+- **Calcium contracts, magnesium relaxes.** Zinc and copper compete.
+- **Oils:** "Press it cold, rotate it often, never reuse it"
 - **Kwashiorkor = swollen** (low protein); **Marasmus = skin and bones** (low everything).
 
 ## 📏 Golden rules
