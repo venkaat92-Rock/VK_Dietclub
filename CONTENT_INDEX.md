@@ -4,6 +4,7 @@ A running log of every piece of content, newest first.
 
 | Date | Type | Title | File | Status |
 |---|---|---|---|---|
+| 2026-12-31 | Research | Reel style analysis: papercut "versus" infographic and 3D explainer (two reference reels), with a DietClub style guide and costs | [research/2026-12-31-reel-style-analysis-papercut-and-3d.md](research/2026-12-31-reel-style-analysis-papercut-and-3d.md) | Done |
 | 2026-12-31 | Calendar | 32 reel scripts for middle-age adults and parents (topic, catchy post heading, concept, timed script) in Excel | [calendar/2026-12-31-scripts-middle-age-and-parents.xlsx](calendar/2026-12-31-scripts-middle-age-and-parents.xlsx) · [md](calendar/2026-12-31-scripts-middle-age-and-parents.md) | Ready for review |
 | 2026-12-28 | Live class | Day 8: Minerals, cooking oils and supplement safety | [live-class/2026-12-28-day08-minerals-oils-supplements.md](live-class/2026-12-28-day08-minerals-oils-supplements.md) | In progress |
 | 2026-12-23 | Social | Instagram Reel: Don't skip breakfast (AI avatar, Instagram-safe edit with hook, benefit ticks, food cards, cover, caption) | [social/2026-12-23-reel-ai-avatar-breakfast-instagram.md](social/2026-12-23-reel-ai-avatar-breakfast-instagram.md) | Ready for review |
