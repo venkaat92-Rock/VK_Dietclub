@@ -36,3 +36,21 @@ Made with Seedream 5.5 from 5 new reference photos: same face, hair, beard and g
 ## Comparison
 
 [avatar-comparison.jpg](avatar-comparison.jpg): your real photo vs the old MAGI-2 avatar (v2) vs the new Intone avatar (v3).
+
+## All avatar versions
+
+[avatar-versions.jpg](avatar-versions.jpg) shows every avatar with its version number:
+
+| Version | What it is |
+|---|---|
+| V1 | Dec 23 test avatar |
+| V2 | MAGI-2 avatar, reel v1/v2 |
+| V3 | Kitchen still (used in reel v3) |
+| V4 | Dining-table still |
+| V5 | Holding-tape still |
+| V6 | V3 edit A (brows thicker: wrong direction) |
+| V7 | V3 edit B |
+| V8 | V3 edit C: soft brows, warm matte skin |
+| V9 | V3 edit D: soft brows, warm matte skin |
+
+Brow/skin close-up: [brows-skin-edit-compare.jpg](brows-skin-edit-compare.jpg).
