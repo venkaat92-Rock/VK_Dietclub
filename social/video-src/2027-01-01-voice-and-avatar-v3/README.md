@@ -23,11 +23,12 @@ Made with Seedream 5.5 from 5 new reference photos: same face, hair, beard and g
 - 2: dining table with a dal/sabzi thali, serious point
 - 3: home studio corner holding a measuring tape, surprised
 
-## Credits
+## Credits (actual, from the Higgsfield transaction log)
 
 | Item | Credits |
 |---|---|
-| Voice clone | 0 |
-| ElevenLabs takes | ~7.6 + ~5 |
-| Seed Audio take | small |
-| Stills | ~1.5 |
+| Voice clone (one-time; the clone is reusable for every future video) | 40 |
+| ElevenLabs v4 takes (4 × 2.53) | 10.1 |
+| Seed Audio 1.5 take | 2.3 |
+| 3 avatar stills (Seedream 5.5) | 3 |
+| **Total** | **55.4** |
