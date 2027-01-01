@@ -4,7 +4,7 @@ A running log of every piece of content, newest first.
 
 | Date | Type | Title | File | Status |
 |---|---|---|---|---|
-| 2026-12-31 | Social | Reel: Your belt size is a health test (script #1): MAGI-2 avatar + papercut style, full/split/papercut scenes, caption | [social/2026-12-31-reel-waist-size-avatar.md](social/2026-12-31-reel-waist-size-avatar.md) | Draft: lip-sync drifts after 10 s |
+| 2026-12-31 | Social | Reel: Your belt size is a health test (script #1): MAGI-2 avatar, lip-synced, avatar in 6 positions, papercut style, caption | [social/2026-12-31-reel-waist-size-avatar.md](social/2026-12-31-reel-waist-size-avatar.md) | v2 ready for review (lip-synced, engaging edit) |
 | 2026-12-31 | Research | Reel style analysis: papercut "versus" infographic and 3D explainer (two reference reels), with a DietClub style guide and costs | [research/2026-12-31-reel-style-analysis-papercut-and-3d.md](research/2026-12-31-reel-style-analysis-papercut-and-3d.md) | Done |
 | 2026-12-31 | Calendar | 32 reel scripts for middle-age adults and parents (topic, catchy post heading, concept, timed script) in Excel | [calendar/2026-12-31-scripts-middle-age-and-parents.xlsx](calendar/2026-12-31-scripts-middle-age-and-parents.xlsx) · [md](calendar/2026-12-31-scripts-middle-age-and-parents.md) | Ready for review |
 | 2026-12-28 | Live class | Day 8: Minerals, cooking oils and supplement safety | [live-class/2026-12-28-day08-minerals-oils-supplements.md](live-class/2026-12-28-day08-minerals-oils-supplements.md) | In progress |
