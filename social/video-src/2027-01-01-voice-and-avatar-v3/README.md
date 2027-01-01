@@ -32,3 +32,7 @@ Made with Seedream 5.5 from 5 new reference photos: same face, hair, beard and g
 | Seed Audio 1.5 take | 2.3 |
 | 3 avatar stills (Seedream 5.5) | 3 |
 | **Total** | **55.4** |
+
+## Comparison
+
+[avatar-comparison.jpg](avatar-comparison.jpg): your real photo vs the old MAGI-2 avatar (v2) vs the new Intone avatar (v3).
